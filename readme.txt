@@ -29,19 +29,6 @@ python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/hot_choc_
 python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/hazelnut_cocoa_spread_nutella_200gm_80135463/ 2048 1000 ~/MiniMarket80/processed_object_dataset/object_dataset_with_1000_samples_each_2048_points/
 python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/crunchy_peanut_butter_sunpat_400gm_5060391623092/ 2048 1000 ~/MiniMarket80/processed_object_dataset/object_dataset_with_1000_samples_each_2048_points/
 
-If this work was useful to you, consider citing the paper below:
-@Article{ai7030096,
-AUTHOR = {Sorour, Mohamed and Rattray, Emma and Syahrulfath, Arfa and Jaramillo, Jorge and Lin, Saravut and Webb, Barbara},
-TITLE = {The MiniMarket80 Dataset for Evaluation of Unique Item Segmentation in Point Clouds},
-JOURNAL = {AI},
-VOLUME = {7},
-YEAR = {2026},
-NUMBER = {3},
-ARTICLE-NUMBER = {96},
-URL = {https://www.mdpi.com/2673-2688/7/3/96},
-ISSN = {2673-2688},
-DOI = {10.3390/ai7030096}
-}
 python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/coffee_instant_kenco_millicano_americano_100gm_8711000519141/ 2048 1000 ~/MiniMarket80/processed_object_dataset/object_dataset_with_1000_samples_each_2048_points/
 python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/cereal_kelloggs_crunchy_nut_honey_and_nut_300gm_5053827209762/ 2048 1000 ~/MiniMarket80/processed_object_dataset/object_dataset_with_1000_samples_each_2048_points/
 python 1_generate_object_pc_dataset_hdf5.py ~/MiniMarket80/raw_dataset/biscuits_belvita_breakfast_biscuits_golden_oats_5_pack_225gm_7622210740458/ 2048 1000 ~/MiniMarket80/processed_object_dataset/object_dataset_with_1000_samples_each_2048_points/
@@ -71,3 +58,16 @@ python item_pointeNet_inference.py \
 ~/MiniMarket80/segmentation/realworld_pointcloud_scenes/realworld_scene_7_cropped.pcd \
 --input_size 20480 --sample_idx 17
 
+If this work was useful to you, consider citing the paper below:
+@Article{ai7030096,
+AUTHOR = {Sorour, Mohamed and Rattray, Emma and Syahrulfath, Arfa and Jaramillo, Jorge and Lin, Saravut and Webb, Barbara},
+TITLE = {The MiniMarket80 Dataset for Evaluation of Unique Item Segmentation in Point Clouds},
+JOURNAL = {AI},
+VOLUME = {7},
+YEAR = {2026},
+NUMBER = {3},
+ARTICLE-NUMBER = {96},
+URL = {https://www.mdpi.com/2673-2688/7/3/96},
+ISSN = {2673-2688},
+DOI = {10.3390/ai7030096}
+}
